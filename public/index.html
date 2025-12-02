@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Escolar</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Servidor de Alumnos</h1>
+        
+        <div class="filters">
+            <button onclick="cargarDatos('./MOCK_DATA.json')">🔄 Ver Todos</button>
+            <button onclick="cargarDatos('/api/idm')">🎨 Alumnos IDM</button>
+            <button onclick="cargarDatos('/api/isc-yucatan')">💻 ISC Yucatán</button>
+        </div>
+
+        <div id="contenedor-tabla">
+            <p>Selecciona una opción arriba...</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>

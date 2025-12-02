@@ -1,0 +1,16 @@
+{
+  "name": "servidor-alumnos",
+  "version": "1.0.0",
+  "description": "Servidor estático para visualización de datos fake",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js" 
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0"
+  },
+  "author": "Tu Nombre"
+}
